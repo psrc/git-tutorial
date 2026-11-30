@@ -34,10 +34,14 @@ Shortcut Keys
 - `r ji('left_arrow')` `r ji('right_arrow')`: advance slide
 </aside>
 
-### Session #2 (TBD): Pull Requests & Merges
+### Session #2 (Dec X, 2026): Pull Requests & Merges
 
 - Why and how to create a pull request (PR)
 - How to merge branches
+
+```{r embed-xaringan-pr-merge, echo=FALSE}
+xaringanExtra::embed_xaringan(url = "slides/pr-merge.html", ratio = "16:9")
+```
 
 ### Session #3 (TBD): Undoing
 

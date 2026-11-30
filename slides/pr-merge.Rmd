@@ -1,9 +1,9 @@
 ---
 title: "Pull Requests and Merges"
-date: "December 1, 2026"
+date: "December X, 2026"
 output:
   xaringan::moon_reader:
-    css: xaringan-themer.css
+    css: xaringan-themer-pr-merges.css
     lib_dir: libs
     nature:
       highlightStyle: github
@@ -67,7 +67,7 @@ class: inverse, middle, center
 # What is a Pull Requests (PR)
 
 .f3[
-- A request for someone to pull your code and look at it.
+- A request for someone to pull your branch's code and look at it.
 
 - Underlying purpose is to review before merging branch into another one.
 
@@ -85,7 +85,7 @@ class: inverse, middle
 .f2[
 Prepping for the PR
 
-Create the PR
+Everyone create a PR
 ]
 
 ---
@@ -132,6 +132,18 @@ Create the PR
 - Signals “this is ready for a real review.”
 
 
+]
+
+---
+
+class: inverse, middle
+
+# Merging PRs
+
+.f2[
+Volunteer A - smooth sailing
+
+Volunteer B - merge conflict
 ]
 
 ---
