@@ -1,6 +1,6 @@
 ---
 title: "Pull Requests and Merges"
-date: "December X, 2026"
+date: "December 15, 2026"
 output:
   xaringan::moon_reader:
     css: xaringan-themer-pr-merges.css
