@@ -107,7 +107,7 @@ Everyone create a PR
 
 2. Add two new commits to new branch
 
-  2. Edit `ingredients.R` file by adding a new ingredient
+  2. Edit `ingredients-list.R` file by adding a new ingredient
 
   3. Commit
 
